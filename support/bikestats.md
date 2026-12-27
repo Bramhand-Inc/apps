@@ -15,7 +15,7 @@ Please include:
 - A brief description of the issue or request
 - Your iPhone model (e.g. iPhone 16 Pro)
 - iOS version (Settings → General → About)
-- App version (BikeStats → Dashboard → ⓘ → About)
+- App version (BikeStats → Dashboard → ⚙️ → Version)
 
 We aim to respond within **2 business days**.
 
@@ -41,7 +41,7 @@ BikeStats is dedicated to cycling. It reads workouts recorded as "Outdoor Cycle"
 The Outdoor tab shows rides recorded with GPS or a speed sensor (where actual distance is available). The Indoor tab shows stationary or trainer rides — typically logged from Apple Watch's Indoor Cycle workout or apps like Zwift. On Apple Watch, selecting "Indoor Cycle" at workout start flags the session as indoor.
 
 **What is indoor distance estimation?**
-Many indoor bike sessions don't record distance — your stationary bike has no GPS and the app may not track wheel rotations. BikeStats estimates the distance for these sessions using your average outdoor cycling speed for that year (or the nearest year if you have no outdoor rides that year). Estimated distances are marked with a `~` symbol throughout the app.
+Many indoor bike sessions don't record distance — your stationary bike has no GPS and the app may not track wheel rotations. BikeStats estimates the distance for these sessions using your average outdoor cycling speed for that year (or the nearest year if you have no outdoor rides that year). You can instead set your own average speed in Settings. Estimated distances are marked with a `~` symbol throughout the app.
 
 **My indoor rides are showing a very high or low estimated distance. Why?**
 Indoor distance estimates are based on your outdoor average speed, which may not match how hard you ride indoors. For example, a Peloton ride at high resistance is more effort than a casual outdoor cruise at the same speed. The estimate is a rough approximation — useful for totals and trends, but not suitable for precise comparisons.
@@ -73,5 +73,5 @@ BikeStats is a standard paid app purchase tied to your Apple ID. It is available
 
 ---
 
-*Last updated: July 2026*
+*Last updated: December 2026*
 *Bramhand Inc.*

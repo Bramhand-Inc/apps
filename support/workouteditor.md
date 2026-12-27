@@ -33,7 +33,10 @@ If you recorded an indoor workout — like a treadmill run or spin class — and
 Your original workout is never modified or deleted. Workout Editor creates a new workout entry in Apple Health with the added data. The app flags the original as "has a copy" so you can choose to delete it from Apple Health if you prefer a clean history.
 
 **Which workout types does Workout Editor support?**
-Workout Editor works with any workout type stored in Apple Health that supports distance: walking, running, cycling, hiking, swimming, rowing, and more. If the workout has no distance recorded, you can add it.
+Walking, running, cycling, hiking, swimming, rowing, elliptical, cross training, jump rope, and "Other" workouts. Strength training is not listed, because distance does not apply to it.
+
+**Why don't I see an older workout?**
+Workout Editor lists workouts from the last 7 days.
 
 **Can I edit a workout's start time, duration, or calories?**
 No. Workout Editor adds missing distance to existing workouts — it does not change start time, duration, or calories. The enhanced copy carries over the original duration and calorie data exactly.
@@ -42,7 +45,7 @@ No. Workout Editor adds missing distance to existing workouts — it does not ch
 No. Workout Editor reads from Apple Health regardless of how your workouts were recorded — Apple Watch, iPhone, third-party apps like Strava or Zwift, or manual entries.
 
 **Will the enhanced workout show in Apple Fitness?**
-Yes. The enhanced copy appears in Apple Health and is visible in Apple Fitness, Strava, and any other app that reads workouts from Apple Health.
+Yes. The enhanced copy appears in Apple Health and is visible in Apple Fitness. Other apps that import workouts from Apple Health may also show it, depending on their settings.
 
 **Does Workout Editor work without internet?**
 Yes. All processing happens entirely on your device. Workout Editor has no internet connection and does not transmit any data.
@@ -59,5 +62,5 @@ Workout Editor does not store any data of its own. The enhanced workouts are wri
 
 ---
 
-*Last updated: August 2026*
+*Last updated: December 2026*
 *Bramhand Inc.*

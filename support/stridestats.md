@@ -38,7 +38,7 @@ If you use an Apple Watch, your workouts are automatically synced to Health. If 
 StrideStats tracks walking, running, and hiking workouts recorded in Apple Health. Indoor treadmill sessions are detected automatically using the "Indoor Workout" flag that Apple Watch sets when you choose Indoor Walk or Indoor Run.
 
 **What is the difference between the Running and Walking tabs?**
-The Running tab shows only running sessions with pace trends, power, and stride length. The Walking tab shows walking and hiking sessions together. You can switch between walking and hiking using the segment picker at the top of the Walking tab.
+The Running tab shows only running sessions with pace trends and average power. The Walking tab shows walking and hiking sessions together. You can switch between walking and hiking using the segment picker at the top of the Walking tab.
 
 **What is the Steps tab?**
 The Steps tab shows your daily step counts as recorded by your iPhone or Apple Watch pedometer. These are independent of logged workout sessions — they reflect every step you take throughout the day, not just during exercise.
@@ -50,7 +50,7 @@ StrideStats reads daily step totals from Apple Health using the same pedometer d
 Running cadence and power data require a compatible accessory (Apple Watch Ultra, Stryd pod, or similar sensor) that writes data to Apple Health. Sessions recorded without these sensors will show no cadence or power values.
 
 **How far back does StrideStats go?**
-StrideStats loads all walking, running, and hiking workouts stored in Apple Health — there is no date limit. If you have years of workout history, they will all appear in the All time filter and in the year-over-year comparison.
+StrideStats loads all walking, running, and hiking workouts stored in Apple Health — there is no date limit for workouts. Daily step counts go back up to six years.
 
 **Does StrideStats work without internet?**
 Yes. All calculations run entirely on your device. StrideStats has no internet connection and does not transmit any data.
@@ -73,5 +73,5 @@ StrideStats is a standard paid app purchase tied to your Apple ID. It is availab
 
 ---
 
-*Last updated: July 2026*
+*Last updated: December 2026*
 *Bramhand Inc.*

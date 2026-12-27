@@ -1,6 +1,6 @@
 # Privacy Policy — BikeStats
 
-**Last updated: July 2026**
+**Last updated: December 2026**
 
 ## Summary
 BikeStats stores no data of its own. It reads cycling workout data that already exists in Apple Health on your device, performs all calculations locally, and displays the results. Nothing is uploaded, transmitted, or shared.
@@ -20,7 +20,7 @@ BikeStats reads this data only when you open the app and only to display your st
 All calculations — including the indoor distance estimation — are performed entirely on your device. BikeStats has no server, no backend, and no network connection of any kind. Your Health data never leaves your device.
 
 ## Indoor Distance Estimation
-For indoor cycling sessions that do not have recorded distance, BikeStats calculates an estimated distance using your average outdoor cycling speed from the same year (or the nearest available year). This calculation runs locally on your device and is stored only in memory while the app is open.
+For indoor cycling sessions that do not have recorded distance, BikeStats calculates an estimated distance using your average outdoor cycling speed from the same year (or the nearest available year), or a speed you set in Settings. This calculation runs locally on your device and is stored only in memory while the app is open.
 
 ## Data We Do Not Collect
 - We do not collect, store, or transmit any personal information
@@ -49,3 +49,4 @@ Questions? Email us at: app AT bramhand DOT com
 
 ## Version History
 - **v1.0 (July 2026)** — Initial release.
+- **December 2026** — Noted the custom speed option for indoor distance estimates.

@@ -1,6 +1,6 @@
 # Terms of Use — BikeStats
 
-**Last updated: July 2026**
+**Last updated: December 2026**
 
 ## Acceptance
 By downloading or using BikeStats, you agree to these terms. If you do not agree, do not use the app.
@@ -18,7 +18,7 @@ BikeStats is available for a one-time purchase through the App Store. Once purch
 BikeStats reads cycling workout data from Apple Health to display your ride history and statistics. By granting HealthKit access, you authorize BikeStats to read this data on your device. All processing occurs locally. BikeStats does not transmit your Health data anywhere.
 
 ## Indoor Distance Estimates
-BikeStats estimates distance for indoor rides that lack GPS or sensor data by applying your average outdoor cycling speed to the session duration. These estimates are informational only. Actual distances may differ depending on your equipment, resistance settings, and riding style. Do not rely on estimated distances for training decisions.
+BikeStats estimates distance for indoor rides that lack GPS or sensor data by applying your average outdoor cycling speed, or a speed you set in Settings, to the session duration. These estimates are informational only. Actual distances may differ depending on your equipment, resistance settings, and riding style. Do not rely on estimated distances for training decisions.
 
 ## Not Medical Advice
 BikeStats is a personal fitness statistics tool. It is not a medical device and does not provide medical advice, diagnosis, or treatment recommendations.
@@ -67,3 +67,4 @@ Website: https://app.bramhand.com/support/bikestats
 
 ## Version History
 - **v1.0 (July 2026)** — Initial release.
+- **December 2026** — Noted the custom speed option for indoor distance estimates.
